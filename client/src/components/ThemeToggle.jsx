@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 
-const KEY = "uno-portfolio-theme";
+const KEY = "Alvin-portfolio-theme";
 
 function savedTheme() {
   try {

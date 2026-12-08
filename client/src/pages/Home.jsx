@@ -19,7 +19,7 @@ export default function Home() {
     <>
       <div className="container hero">
         <div className="hero-text">
-          <h1>I'm Uno, a Software Developer</h1>
+          <h1>I'm Alvin, a Software Developer</h1>
           <p>
             Computer science student in Minnesota. I build full-stack web apps, and I'm headed into
             embedded systems for medical devices.
@@ -33,7 +33,7 @@ export default function Home() {
         <figure className="hero-photo">
           <img
             src="/images/profile.png"
-            alt="Portrait of Uno Mawlue"
+            alt="Portrait of Alvin Mawlue"
             onError={(e) => {
               if (!e.currentTarget.src.endsWith("profile.svg")) e.currentTarget.src = "/images/profile.svg";
             }}
@@ -74,7 +74,7 @@ export default function Home() {
               <p>
                 I started college in political science and switched to computer science. Now I'm in my
                 last semester. My coursework covers operating systems, networking, security, reverse
-                engineering, and algorithms, and I've also been working since 2023.
+                engineering, and algorithms. I also have experience building full-stack web apps with Rails, Django, React, and Node.
               </p>
               <p>
                 Next I'm going for a master's in embedded systems. My goal is to write reliable software

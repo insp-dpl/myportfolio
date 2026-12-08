@@ -20,7 +20,7 @@ export default function Header() {
       <div className="container header-inner">
         <Link className="logo" to="/">
           <img src="/images/logo.svg" alt="" width="34" height="34" />
-          <span>Uno Mawlue</span>
+          <span>Alvin Mawlue</span>
         </Link>
         <div className="header-actions">
           <nav className={`main-nav${open ? " is-open" : ""}`} id="primary-nav" aria-label="Main">
